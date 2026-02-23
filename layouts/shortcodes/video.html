@@ -1,0 +1,9 @@
+{{- $video := .Page.Resources.GetMatch (printf "*%s*" (.Get "src")) -}}
+{{- if $video -}}
+<video controls width="100%">
+  <source src="{{ $video.RelPermalink }}" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+{{- else -}}
+  <p style="color:red;">Video not found: {{ .Get "src" }}</p>
+{{- end -}}
