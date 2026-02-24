@@ -3,7 +3,7 @@ author: "Andreas M"
 title: "AI driven Network Management & Automation"
 date: 2026-02-18T08:17:20+01:00
 description: "Can AI help me manage, verify, test and automate my network"
-draft: true
+draft: false
 toc: true
 #featureimage: ""
 #thumbnail: "/images/thumbnail.png" # Sets thumbnail image appearing inside card on homepage.
