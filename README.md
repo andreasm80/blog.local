@@ -4,5 +4,5 @@ This repository is the content for my blog-page  [blog.andreasm.io](https://blog
 
 Currently the theme I am using is the VMware Clarity [Theme](https://github.com/chipzoller/hugo-clarity)
 
-
+- long time since last update... I know
 
